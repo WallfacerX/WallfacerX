@@ -2221,6 +2221,12 @@
       "contributionCount": 1,
       "contributionLevel": "FIRST_QUARTILE",
       "level": 1
+    },
+    {
+      "date": "2027-01-02",
+      "contributionCount": 0,
+      "contributionLevel": "NONE",
+      "level": 0
     }
   ]
 }
